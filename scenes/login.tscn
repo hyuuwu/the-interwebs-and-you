@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://dwiw2xucsyank"]
+
+[ext_resource type="Script" uid="uid://bc0n7ycfc8l78" path="res://scripts/login.gd" id="1_nw41r"]
+[ext_resource type="Texture2D" uid="uid://dqso46jfiescd" path="res://sprites/login.png" id="1_pymad"]
+[ext_resource type="AudioStream" uid="uid://cepfcxcss5dnt" path="res://audio/boot.mp3" id="2_cs5o2"]
+[ext_resource type="Texture2D" uid="uid://l7sl0ebn87fy" path="res://sprites/help.png" id="3_0emk2"]
+
+[node name="Login" type="Node2D" unique_id=588044086]
+script = ExtResource("1_nw41r")
+
+[node name="Boot" type="AudioStreamPlayer" parent="." unique_id=1518463714]
+stream = ExtResource("2_cs5o2")
+
+[node name="bg" type="Sprite2D" parent="." unique_id=650638299]
+position = Vector2(960, 540)
+texture = ExtResource("1_pymad")
+
+[node name="Label" type="Label" parent="." unique_id=1488171749]
+offset_left = 872.0
+offset_top = 547.0
+offset_right = 1081.0
+offset_bottom = 652.0
+theme_override_font_sizes/font_size = 76
+text = "name"
+horizontal_alignment = 1
+
+[node name="LineEdit" type="LineEdit" parent="." unique_id=1596484066]
+offset_left = 779.0
+offset_top = 668.0
+offset_right = 1195.0
+offset_bottom = 727.0
+placeholder_text = "pass?"
+alignment = 1
+caret_blink = true
+secret = true
+secret_character = "*"
+
+[node name="Help" type="TextureButton" parent="." unique_id=2118769751]
+offset_left = 1194.0
+offset_top = 665.0
+offset_right = 1258.0
+offset_bottom = 729.0
+texture_normal = ExtResource("3_0emk2")
+
+[node name="help label" type="Label" parent="." unique_id=735083802]
+visible = false
+offset_left = 1134.0
+offset_top = 639.0
+offset_right = 1323.0
+offset_bottom = 662.0
+text = "what is the background?"
+
+[connection signal="text_submitted" from="LineEdit" to="." method="_on_line_edit_text_submitted"]
+[connection signal="pressed" from="Help" to="." method="_on_help_pressed"]

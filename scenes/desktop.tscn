@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://qg8esrj3h6c6"]
+
+[ext_resource type="Texture2D" uid="uid://dg6f4hxg6omw2" path="res://sprites/desktop/bg.png" id="1_xxa2h"]
+[ext_resource type="Texture2D" uid="uid://cwqg4r6cfh5f3" path="res://sprites/desktop/dock.png" id="2_7gre8"]
+
+[node name="Node2D" type="Node2D" unique_id=497206702]
+
+[node name="Bg" type="Sprite2D" parent="." unique_id=1955403427]
+position = Vector2(960, 540)
+texture = ExtResource("1_xxa2h")
+
+[node name="Dock" type="Sprite2D" parent="." unique_id=545284671]
+position = Vector2(960, 1048)
+texture = ExtResource("2_7gre8")

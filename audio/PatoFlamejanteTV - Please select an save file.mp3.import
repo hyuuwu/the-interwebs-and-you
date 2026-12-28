@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bv1t5i3tdb76r"
+path="res://.godot/imported/PatoFlamejanteTV - Please select an save file.mp3-4cd69c5db86bf8f4c1be3823e0c403ff.mp3str"
+
+[deps]
+
+source_file="res://audio/PatoFlamejanteTV - Please select an save file.mp3"
+dest_files=["res://.godot/imported/PatoFlamejanteTV - Please select an save file.mp3-4cd69c5db86bf8f4c1be3823e0c403ff.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
